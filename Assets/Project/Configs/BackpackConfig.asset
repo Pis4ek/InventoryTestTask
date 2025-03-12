@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4da103909e6640db8dab4b68116c8c3b, type: 3}
+  m_Name: BackpackConfig
+  m_EditorClassIdentifier: 
+  _slots:
+  - <ItemType>k__BackingField: 1
+    <LocalPositionOnBackpack>k__BackingField: {x: -0.327, y: 0.174, z: 0.085}
+    <Icon>k__BackingField: {fileID: 21300000, guid: b44f5eb1b8b47274abff0dfc99c5c33c,
+      type: 3}
+  - <ItemType>k__BackingField: 2
+    <LocalPositionOnBackpack>k__BackingField: {x: 0, y: 0.109, z: -0.089}
+    <Icon>k__BackingField: {fileID: 21300000, guid: dff8d129c18c77044bda45eee14d83d0,
+      type: 3}
+  - <ItemType>k__BackingField: 3
+    <LocalPositionOnBackpack>k__BackingField: {x: 0.227, y: -0.035, z: -0.054}
+    <Icon>k__BackingField: {fileID: 21300000, guid: 2c31aad3bde073e43b0ecae227daed32,
+      type: 3}
+  <ID>k__BackingField: default_backpack
