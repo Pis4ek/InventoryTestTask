@@ -22,8 +22,8 @@ namespace Project.Scripts.RequestSender
         {
             _backpackInventory = backpackInventory;
 
-            _backpackInventory.OnItemAdded += (itemId, slotId) => SendInventoryEvent(itemId, slotId, "added");
-            _backpackInventory.OnItemRemoved += (itemId, slotId) => SendInventoryEvent(itemId, slotId, "removed");
+            //_backpackInventory.OnItemAdded += (itemId, slotId) => SendInventoryEvent(itemId, slotId, "added");
+            //_backpackInventory.OnItemRemoved += (itemId, slotId) => SendInventoryEvent(itemId, slotId, "removed");
         }
 
         private async Task SendInventoryEvent(int itemEntityId, int slotId, string action)
